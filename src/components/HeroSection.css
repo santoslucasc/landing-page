@@ -1,0 +1,110 @@
+*{
+  margin-top: 0;
+}
+.hero-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #78c9ff6d 0%, #16213e 100%);
+  color: #4fcdff;
+  text-align: center;
+
+}
+
+.hero-content {
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  max-width: 1200px;
+}
+
+
+@media (min-width: 768px) {
+  .hero-content {
+    flex-direction: row;
+    text-align: center;
+  }
+}
+
+.image-wrapper {
+  flex-shrink: 0;
+}
+
+.profile-pic {
+  width: 350px;
+  height: 350px;
+  border-radius: 50%; 
+  object-fit: cover;
+  margin-right: 2.5rem;
+  border: 4px solid #4474fa; 
+  box-shadow: 0 0 30px rgba(0, 217, 255, 0.551); 
+}
+
+.hero-name {
+  font-size: 4.5rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.hero-title {
+  font-size: 1.2rem;
+  color: #a4dcff; 
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+}
+
+.hero-tagline {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #ffffff;
+  
+}
+
+.highlight {
+  color: #ffffff;
+  padding: 2px 8px;
+
+}
+
+.hero-location {
+  margin-top: 2.5rem;
+  font-size: 1rem;
+  opacity: 0.8;
+  text-transform: uppercase;
+  color: #a4dcff;
+}
+
+.scroll-indicator {
+  position: absolute;
+  bottom: 30px;
+  font-size: 5rem;
+  color: #4fcdff;
+  cursor: pointer;
+}
+.name-card {
+  transform: scale(1.0); 
+  background: #f9f9f9;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  transition: transform 0.3s ease;
+}
+
+.name-card:hover {
+  transform: scale(1.02); 
+  border-color: 4px solid #4474fa;
+  box-shadow: 0 0 20px rgba(0, 217, 255, 0.551); 
+}
+
+.name-card h3 {
+  border: 4px solid #4474fa;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}

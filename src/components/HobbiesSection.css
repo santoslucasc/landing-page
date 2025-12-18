@@ -1,0 +1,59 @@
+.hobbies-container {
+  padding: 4rem 2rem;
+  background-color: #1a1a2e; 
+  color: #fff;
+  text-align: center;
+}
+.hobbie-title {
+  font-size: 2rem;
+  color: #ffffff;
+  margin-bottom: 3rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.hobbies-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.hobby-card {
+  background: #fff;
+  color: #333;
+  width: 300px;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.hobby-card:hover {
+  transform: scale(1.05) rotate(1deg); 
+}
+
+.hobby-image-placeholder {
+  height: 200px;
+  background-color: #eee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4rem;
+  border-bottom: 4px solid #e94560;
+}
+
+.hobby-image-placeholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hobby-info {
+  padding: 1.5rem;
+}
+
+.hobby-info h3 {
+  color: #e94560;
+  margin-bottom: 0.5rem;
+}
